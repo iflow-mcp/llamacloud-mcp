@@ -8,7 +8,7 @@ dev = [
 ]
 
 [project]
-name = "llamacloud-mcp"
+name = "iflow-mcp_llamacloud-mcp"
 version = "1.0.0"
 description = "Expose LlamaCloud services as MCP tools"
 readme = "README.md"
